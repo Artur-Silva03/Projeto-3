@@ -1,1 +1,0 @@
-alert("Inicio do projeto 3")
